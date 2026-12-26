@@ -1,0 +1,1 @@
+Ide tegyél egy széles, 16:9-es képet hero-cinema.jpg néven. Ha nincs kép, a weboldal sötét háttérrel jelenik meg.
